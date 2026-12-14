@@ -20,6 +20,7 @@ import minimartAi from "../assets/images/projects/MiniMartAI.png";
 import clientflow from "../assets/images/projects/ClientFlow.png";
 import voiceforge from "../assets/images/projects/VoiceForge.png";
 import wobbleWars from "../assets/images/projects/WobbleWars.png";
+import animeDraftWar from "../assets/images/projects/AnimeDraftWar.png";
 
 const projects = [
   {
@@ -90,6 +91,17 @@ const projects = [
   },
   {
     id: 7,
+    title: "Anime Draft War",
+    category: "1v1 Competitive Roster Battler",
+    image: animeDraftWar,
+    description:
+      "A 1v1 online and pass-and-play anime character draft battler featuring 6-round category drafting, room-code multiplayer, ability counters, role synergy, and deterministic showdown analysis.",
+    tech: ["React", "REST API", "Multiplayer", "CSS"],
+    live: "https://anime-draft-war.vercel.app/",
+    github: "https://github.com/IchigoxBankai",
+  },
+  {
+    id: 8,
     title: "Wobble Wars",
     category: "3D Multiplayer Physics Party Game",
     image: wobbleWars,
@@ -100,7 +112,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai/wobble-wars",
   },
   {
-    id: 8,
+    id: 9,
     title: "VoiceForge AI",
     category: "AI Voice & Speech Platform",
     image: voiceforge,
@@ -111,7 +123,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai/voiceforge",
   },
   {
-    id: 9,
+    id: 10,
     title: "BrewBite Café",
     category: "Digital Café & Tabletop Ordering System",
     image: brewbite,
@@ -122,7 +134,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai",
   },
   {
-    id: 10,
+    id: 11,
     title: "GameVault",
     category: "Android Games Showcase & Hub",
     image: gamevault,
@@ -133,7 +145,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai",
   },
   {
-    id: 11,
+    id: 12,
     title: "ToolSpace",
     category: "Utility & Developer Suite",
     image: toolspace,
@@ -144,7 +156,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai/ToolSpace",
   },
   {
-    id: 12,
+    id: 13,
     title: "Monster",
     category: "Energy Drink Website",
     image: Monster,
@@ -155,7 +167,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai",
   },
   {
-    id: 13,
+    id: 14,
     title: "AppVault",
     category: "Android App Showcase & Hub",
     image: appvault,
@@ -166,7 +178,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai/app-vault",
   },
   {
-    id: 14,
+    id: 15,
     title: "DevDash",
     category: "Developer Workspace",
     image: devdash,
@@ -177,7 +189,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai/devdash",
   },
   {
-    id: 15,
+    id: 16,
     title: "Stylo",
     category: "Luxury Sneaker Website",
     image: stylo,
@@ -188,7 +200,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai/luxury-sneaker",
   },
   {
-    id: 16,
+    id: 17,
     title: "StudyFlow AI",
     category: "AI Learning Platform",
     image: studyflow,
@@ -199,7 +211,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai",
   },
   {
-    id: 17,
+    id: 18,
     title: "PlayVerse",
     category: "Gaming Platform",
     image: playverse,
@@ -210,7 +222,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai",
   },
   {
-    id: 18,
+    id: 19,
     title: "Sudo Cafe",
     category: "Cafe & Culinary Web App",
     image: sudocafe,
@@ -221,7 +233,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai",
   },
   {
-    id: 19,
+    id: 20,
     title: "UH Properties",
     category: "Real Estate Platform",
     image: uhproperties,
@@ -232,7 +244,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai",
   },
   {
-    id: 20,
+    id: 21,
     title: "MiniMart AI",
     category: "AI Retail Store Management OS",
     image: minimartAi,
@@ -243,7 +255,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai/minimart-ai",
   },
   {
-    id: 21,
+    id: 22,
     title: "ClientFlow",
     category: "AI Freelance Business OS",
     image: clientflow,
@@ -254,7 +266,7 @@ const projects = [
     github: "https://github.com/IchigoxBankai/client-flow",
   },
   {
-    id: 22,
+    id: 23,
     title: "AnimeHub",
     category: "Anime Companion Platform",
     image: animehub,

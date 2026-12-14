@@ -51,6 +51,7 @@ function Projects() {
         [
           "CRUNCHA",
           "GithubUniverse",
+          "Anime Draft War",
           "Wobble Wars",
           "Monster",
           "Stylo",
